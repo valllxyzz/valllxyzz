@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hello everyone! you can call me Fahmy or Mi, im from Indonesia and currently im an Undergraduate Electrical Engineering Student.
 
-<!--
-**valllxyzz/valllxyzz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Student interested in Electronics, Technology, and Programming.
 
-Here are some ideas to get you started:
+##  About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+-  Interested in Electronics & Embedded Systems
+-  Exploring Arduino, Robotics & IoT
+-  Learning Python, C/C++ and C#
+-  Exploring Game Development with Unity
+-  Always learning and building new projects
+
+##  Skills & Tools
+
+- Arduino
+- C / C++
+- Python
+- C#
+- Unity
+- Git & GitHub
+- VS Code
+
+##  Featured Projects
+
+- WiFi Controlled Arduino Car
+- WiFi Controlled SumoBot
+- Smart home safety concept (Smoke and Flood Detector)
+
+##  Connect With Me
+
+GitHub: @valllyzyz
+Instagram : @fahmyputraaa
+LinkedIn : https://www.linkedin.com/in/fahmy-putra-b40096346/
